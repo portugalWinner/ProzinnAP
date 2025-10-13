@@ -22,7 +22,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
 </div>
 
-<h3 align="center">Dessas linguagens são minhas dominantes, sei a maioria das coisas que podem ser feitas com essas tecnologias e linguagens!</h3>
+<h3 align="center">Essas linguagens são minhas dominantes, sei a maioria das coisas que podem ser feitas com essas tecnologias e linguagens!</h3>
 
 ###
 
@@ -36,6 +36,8 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
 </div>
+
+<h3 align="center">Minhas redes sociais para entrada de contato comigo!</h3>
 
 ###
 
